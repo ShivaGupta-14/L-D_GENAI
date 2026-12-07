@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "description": "Week 1 AI engineering assignments",
   "scripts": {
-    "support": "node 01-customer-support/index.js"
+    "support": "node 01-customer-support/index.js",
+    "interview": "node 02-interview-evaluator/index.js"
   },
   "author": "",
   "license": "ISC",
