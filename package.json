@@ -7,7 +7,8 @@
     "interview": "node 02-interview-evaluator/index.js",
     "career": "node 03-career-research/index.js",
     "helpdesk": "node 04-university-helpdesk/index.js",
-    "expenses": "node 05-expense-assistant/index.js"
+    "expenses": "node 05-expense-assistant/index.js",
+    "shopping": "node 06-shopping-advisor/index.js"
   },
   "author": "",
   "license": "ISC",
