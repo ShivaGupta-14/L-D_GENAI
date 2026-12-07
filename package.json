@@ -1,0 +1,24 @@
+{
+  "name": "week1-assignments",
+  "version": "1.0.0",
+  "description": "Week 1 AI engineering assignments",
+  "scripts": {
+    "support": "node 01-customer-support/index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "@langchain/core": "^1.5.2",
+    "@langchain/google-genai": "^2.3.8",
+    "@langchain/tavily": "^1.2.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "langchain": "^1.6.10",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
